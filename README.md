@@ -34,5 +34,3 @@ qualquer outro arquivo `.py` para executar o exemplo correspondente.
 MENEZES, Nilo Ney Coutinho. _Introdução à Programação com Python: Algoritmos e
 lógica de programação para iniciantes_. 4ª edição.
 
-Este é um repositório independente de estudos, sem vínculo oficial com o autor
-ou a editora.
